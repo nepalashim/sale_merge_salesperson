@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="merge_salesperson_action_binding" model="ir.values">
+        <field name="name">Merge Salesperson</field>
+        <field name="model">sale.order</field>
+        <field name="key2">client_action_multi</field>
+        <field name="value" eval="'ir.actions.server,%d' % ref('action_merge_salesperson')"/>
+    </record>
+</odoo>
